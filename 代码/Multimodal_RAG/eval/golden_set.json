@@ -1,0 +1,27 @@
+[
+  {
+    "id": "g1",
+    "query": "Flink 窗口类型有哪些",
+    "expected_ids": ["doc_flink_01"]
+  },
+  {
+    "id": "g2",
+    "query": "什么是 watermark",
+    "expected_ids": ["doc_flink_02"]
+  },
+  {
+    "id": "g3",
+    "query": "Milvus 混合检索",
+    "expected_ids": ["doc_milvus_01"]
+  },
+  {
+    "id": "g4",
+    "query": "RAG 评估指标",
+    "expected_ids": ["doc_ragas_01"]
+  },
+  {
+    "id": "g5",
+    "query": "多模态向量检索图片",
+    "expected_ids": ["doc_mm_01"]
+  }
+]

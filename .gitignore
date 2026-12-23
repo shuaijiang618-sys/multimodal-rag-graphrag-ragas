@@ -1,0 +1,26 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and OS / IDE
+logs/
+*.log
+.DS_Store
+.idea/
+*.iml
+
+# Generated ingest / OCR artifacts
+代码/Multimodal_RAG/output/
+代码/Multimodal_RAG/dots_ocr/output/
